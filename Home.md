@@ -19,7 +19,7 @@ Detailed guide can be found [here](https://aws.amazon.com/getting-started/tutori
 
  # High level overview
 
-![](https://drive.google.com/open?id=1ZYIIseDGLDlF_ggGV0aBb_xzZ4ExQsld)
+![]([Imgur](https://i.imgur.com/GDQxbl1.png))
 
 
 # TODOs
