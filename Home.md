@@ -9,11 +9,11 @@ Technology stack used:
 * GCP
 
 
-# Pre-requisites
+# Pre-requisites today
 1. AWS account
 2. GitHub account
 
-# Installation guidelines
+# Installation guidelines today
 1. Fork repository
 2. Create IAM user and aws access key
 Detailed guide can be found [here](https://aws.amazon.com/premiumsupport/knowledge-center/create-access-key/)
