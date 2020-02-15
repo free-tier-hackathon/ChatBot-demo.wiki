@@ -1,3 +1,14 @@
+# ChatterBot for students
+
+Workshop aimed for IT sutdents to learn about cloud native services and free tier capabilities.
+
+Technology stack used:
+* GitHub actions
+* Docker
+* AWS Cloud Native services (ECS, ECR, CloudFormation, CloudWatch, Cloud9 IAM, Lambda & more)
+* GCP
+
+
 # Pre-requisites
 1. AWS account
 2. GitHub account
