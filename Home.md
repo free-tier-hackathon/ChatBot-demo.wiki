@@ -31,4 +31,5 @@ Detailed guide can be found [here](https://aws.amazon.com/getting-started/tutori
 6. add Quality Assurance steps as part of CI/CD pipeline (in between)
 7. improve documentation with more detailed steps (must have)
 8. create a pdf explaining the technology stack used (must have)
-8. offer solution to use external DB, in order to stop loosing trained data on each new deployment (cool to have)
+9. offer solution to use external DB, in order to stop loosing trained data on each new deployment (cool to have)
+10. show how to host it under your own domain (cool to have)
