@@ -29,6 +29,6 @@ Detailed guide can be found [here](https://aws.amazon.com/getting-started/tutori
 4. add deployment guidelines to GCP (cool to have)
 5. add guidelines on setting up Cloud9 environment for development (cool to have)
 6. add Quality Assurance steps as part of CI/CD pipeline (in between)
-7. improve documentation with more detailed steps
-8. create a pdf explaining the technology stack used
-8. offer solution to use external DB, in order to stop loosing trained data on each new deployment
+7. improve documentation with more detailed steps (must have)
+8. create a pdf explaining the technology stack used (must have)
+8. offer solution to use external DB, in order to stop loosing trained data on each new deployment (cool to have)
