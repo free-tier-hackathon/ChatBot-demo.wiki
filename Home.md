@@ -2,11 +2,11 @@
 
 Workshop aimed for IT sutdents to learn about cloud native services and free tier capabilities.
 
-Technology stack used:
+Technology stack:
 * GitHub actions
 * Docker
 * AWS Cloud Native services (ECS, ECR, CloudFormation, CloudWatch, Cloud9 IAM, Lambda & more)
-* GCP
+* GCP (Cloud Run)
 
 
 # Pre-requisites today
