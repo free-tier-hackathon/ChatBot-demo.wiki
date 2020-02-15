@@ -2,7 +2,7 @@
 
 Workshop aimed for IT sutdents to learn about cloud native services and free tier capabilities.
 
-Technology stack:
+Technology stackwe aim for:
 * GitHub actions
 * Docker
 * AWS Cloud Native services (ECS, ECR, CloudFormation, CloudWatch, Cloud9 IAM, Lambda & more)
